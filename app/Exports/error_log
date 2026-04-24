@@ -1,0 +1,164 @@
+[17-Mar-2025 06:26:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[17-Mar-2025 06:27:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[21-Mar-2025 13:32:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[22-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[23-Mar-2025 00:36:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[24-Mar-2025 12:22:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[24-Mar-2025 12:44:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[25-Mar-2025 10:56:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[25-Mar-2025 12:21:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[31-Mar-2025 21:33:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[31-Mar-2025 21:33:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[02-Apr-2025 05:38:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[03-Apr-2025 10:21:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[03-Apr-2025 10:55:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[03-Apr-2025 20:16:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[11-Apr-2025 22:10:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[11-Apr-2025 22:10:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[15-Apr-2025 16:11:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[16-Apr-2025 06:23:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[17-Apr-2025 02:46:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[17-Apr-2025 13:32:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[25-Apr-2025 20:23:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[25-Apr-2025 20:24:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[29-Apr-2025 10:32:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[29-Apr-2025 11:12:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[09-May-2025 11:02:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[10-May-2025 01:08:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[23-May-2025 02:58:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[23-May-2025 13:58:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[29-May-2025 04:59:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[29-May-2025 05:10:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[29-May-2025 08:03:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[29-May-2025 08:14:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[29-May-2025 17:54:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[29-May-2025 19:11:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[01-Jun-2025 07:24:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[01-Jun-2025 23:17:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11
+[02-Jun-2025 19:08:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[02-Jun-2025 21:11:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[03-Jun-2025 09:50:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\FromCollection" not found in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/SubscriberEmailsExport.php on line 10
+[03-Jun-2025 11:15:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Maatwebsite\Excel\Concerns\WithHeadings" not found in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exports/ExportReports.php on line 11

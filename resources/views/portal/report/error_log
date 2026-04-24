@@ -1,0 +1,170 @@
+[26-Mar-2025 12:17:58 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[26-Mar-2025 12:17:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[26-Mar-2025 16:11:03 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[26-Mar-2025 16:11:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[26-Mar-2025 21:16:33 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[26-Mar-2025 21:16:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[28-Mar-2025 10:39:35 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[28-Mar-2025 10:39:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[28-Mar-2025 17:57:44 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[28-Mar-2025 17:57:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[29-Mar-2025 00:16:39 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[29-Mar-2025 00:16:39 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[29-Mar-2025 05:11:46 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[29-Mar-2025 05:11:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[05-Apr-2025 11:58:34 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[05-Apr-2025 11:58:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[05-Apr-2025 12:25:58 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[05-Apr-2025 12:25:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[05-Apr-2025 18:50:23 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[05-Apr-2025 18:50:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[07-Apr-2025 08:26:42 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[07-Apr-2025 08:26:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[08-Apr-2025 17:43:08 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[08-Apr-2025 17:43:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[08-Apr-2025 20:16:56 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[08-Apr-2025 20:16:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[12-Apr-2025 01:28:27 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[12-Apr-2025 01:28:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[17-Apr-2025 13:53:24 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[17-Apr-2025 13:53:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[17-Apr-2025 17:06:59 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[17-Apr-2025 17:06:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[17-Apr-2025 21:14:07 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[17-Apr-2025 21:14:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[22-Apr-2025 16:49:38 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[22-Apr-2025 16:49:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[26-Apr-2025 20:22:08 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[26-Apr-2025 20:22:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[26-Apr-2025 20:22:12 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[26-Apr-2025 20:22:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[26-Apr-2025 20:22:16 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[26-Apr-2025 20:22:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[02-May-2025 11:13:27 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[02-May-2025 11:13:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[02-May-2025 14:10:26 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[02-May-2025 14:10:26 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[02-May-2025 18:48:01 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[02-May-2025 18:48:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[10-May-2025 12:09:49 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[10-May-2025 12:09:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[10-May-2025 12:42:34 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[10-May-2025 12:42:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[10-May-2025 23:16:33 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[10-May-2025 23:16:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[18-May-2025 15:14:52 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[18-May-2025 15:14:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/order_report.blade.php on line 85
+[18-May-2025 17:52:50 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[18-May-2025 17:52:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[18-May-2025 22:18:55 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[18-May-2025 22:18:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[24-May-2025 21:40:58 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[24-May-2025 21:40:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[25-May-2025 12:48:25 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[25-May-2025 12:48:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[31-May-2025 21:41:52 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[31-May-2025 21:41:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/service_request_list.blade.php on line 79
+[01-Jun-2025 12:45:22 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78
+[01-Jun-2025 12:45:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/report/services_report.blade.php on line 78

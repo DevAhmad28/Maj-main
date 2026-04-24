@@ -1,0 +1,80 @@
+[17-Mar-2025 07:06:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[23-Mar-2025 06:52:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[24-Mar-2025 12:18:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[24-Mar-2025 14:43:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[31-Mar-2025 11:37:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[31-Mar-2025 18:02:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[31-Mar-2025 21:33:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[03-Apr-2025 22:58:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[11-Apr-2025 22:10:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[16-Apr-2025 04:57:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[21-Apr-2025 10:18:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[21-Apr-2025 11:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[25-Apr-2025 20:24:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[27-Apr-2025 15:45:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[29-Apr-2025 13:13:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[04-May-2025 16:44:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[04-May-2025 16:53:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[09-May-2025 23:39:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[16-May-2025 05:35:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8
+[23-May-2025 03:01:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Exceptions/Handler.php on line 8

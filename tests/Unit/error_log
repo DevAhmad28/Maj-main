@@ -1,0 +1,72 @@
+[20-Mar-2025 07:21:18 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[20-Mar-2025 17:10:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[24-Mar-2025 21:23:38 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[25-Mar-2025 17:04:43 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[31-Mar-2025 08:41:11 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[31-Mar-2025 21:32:29 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[03-Apr-2025 12:40:15 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[15-Apr-2025 20:37:22 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[20-Apr-2025 02:39:47 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[23-Apr-2025 07:48:11 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[25-Apr-2025 20:40:07 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[29-Apr-2025 18:38:24 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[04-May-2025 13:06:40 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[17-May-2025 20:49:02 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[02-Jun-2025 10:41:29 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[02-Jun-2025 10:41:36 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[02-Jun-2025 12:44:00 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
+[02-Jun-2025 18:57:35 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Unit/ExampleTest.php on line 7
